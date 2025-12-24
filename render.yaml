@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: scrimsbot
+    env: python
+    startCommand: python bot.py
+    plan: free
